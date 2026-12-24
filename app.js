@@ -73,7 +73,10 @@ function heroInstrument() {
     $('#read-you').innerHTML = `<p class="who">Your reading</p><p class="say">${esc(explain(c, topic).text)}</p>`;
     $('#read-them').innerHTML = `<p class="who">Their reading</p><p class="say">${esc(landlordSide(c, topic).text)}</p>`;
     $('#read-law').innerHTML = `<span class="v v-${law.verdict}">${VERDICT[law.verdict]}</span> ${rule ? `<a href="${rule.url}" target="_blank" rel="noopener">${esc(rule.section)}</a>` : ''}`;
-    document.documentElement.style.setProperty('--focus-row', String(picks.indexOf(id)));
+    const btn = sheet.querySelector(`.clause[data-id="${id}"]`);
+    btn.parentElement.after($('#read-law'));
+    const top = btn.getBoundingClientRect().top - sheet.closest('.table').getBoundingClientRect().top;
+    document.documentElement.style.setProperty('--focus-top', `${Math.max(0, top)}px`);
   };
   sheet.addEventListener('click', (e) => { const b = e.target.closest('.clause'); if (b) show(Number(b.dataset.id)); });
   sheet.addEventListener('pointerover', (e) => { const b = e.target.closest('.clause'); if (b && matchMedia('(hover:hover)').matches) show(Number(b.dataset.id)); });
