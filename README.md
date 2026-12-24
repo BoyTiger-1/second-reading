@@ -57,9 +57,10 @@ python3 -m http.server 8080      # or any static server
 # open http://localhost:8080/
 node --test tests/               # unit tests: engine verdicts, network validation, argument checks, citations
 node tests/e2e.mjs               # headless check: loads the page, runs the sample, verifies signatures, screenshots to docs/
+node tests/live-mock.mjs         # live path against a local fake OpenAI-compatible router (no real key)
 ```
 
-`tests/e2e.mjs` expects the local Playwright and Chromium headless shell paths at its top; edit them for your machine.
+Both browser scripts expect the site at http://127.0.0.1:8742/ and the local Playwright and Chromium headless shell paths at its top; edit them for your machine.
 
 ## Limits
 
