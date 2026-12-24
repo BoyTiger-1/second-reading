@@ -1,0 +1,51 @@
+{
+  "jurisdiction": "Washington State, USA",
+  "law": "Residential Landlord-Tenant Act, chapter 59.18 RCW",
+  "publisher": "Washington State Legislature",
+  "retrieved": "2026-12-25",
+  "note": "Quotes are copied word for word from the Legislature's public RCW pages on the retrieval date. Laws change; open the link to read the current text.",
+  "rules": [
+    {
+      "id": "rent_increase",
+      "section": "RCW 59.18.140(3)(a)",
+      "title": "Notice of a rent increase",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.140",
+      "quote": "(3)(a) Except as provided in (b) and (c) of this subsection, a landlord shall provide a minimum of 90 days' prior written notice of an increase in the amount of rent to each affected tenant, and any increase in the amount of rent may not become effective prior to the completion of the term of the rental agreement."
+    },
+    {
+      "id": "deposit_checklist",
+      "section": "RCW 59.18.260(2), (5)",
+      "title": "Deposit needs a written lease and a signed move-in checklist",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.260",
+      "quote": "(2) No deposit may be collected by a landlord unless the rental agreement is in writing and a written checklist or statement is provided by the landlord to the tenant at the commencement of the tenancy specifically describing the condition and cleanliness of or existing damages to the premises, fixtures, equipment, appliances, and furnishings including, but not limited to: (a) Walls, including wall paint and wallpaper; (b) Carpets and other flooring; (c) Furniture; and (d) Appliances. … (5) If the landlord collects a deposit without providing a written checklist at the commencement of the tenancy, the landlord is liable to the tenant for the amount of the deposit, and the prevailing party may recover court costs and reasonable attorneys' fees."
+    },
+    {
+      "id": "deposit_return",
+      "section": "RCW 59.18.280(1)(a)",
+      "title": "When the deposit statement and refund are due",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.280",
+      "quote": "(1)(a) Within 30 days after the termination of the rental agreement and vacation of the premises or, if the tenant abandons the premises as defined in RCW 59.18.310 , within 30 days after the landlord learns of the abandonment, the landlord shall give a full and specific statement of the basis for retaining any of the deposit, and any documentation required by (b) of this subsection, together with the payment of any refund due the tenant under the terms and conditions of the rental agreement."
+    },
+    {
+      "id": "entry",
+      "section": "RCW 59.18.150(6), (7)",
+      "title": "Landlord entry and notice",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150",
+      "quote": "Except in the case of emergency or if it is impracticable to do so, the landlord shall give the tenant at least two days' written notice of his or her intent to enter and shall enter only at reasonable times. … (7) The landlord has no other right of access except by court order, arbitrator or by consent of the tenant."
+    },
+    {
+      "id": "waiver",
+      "section": "RCW 59.18.230(1)(a), (2)(a)-(b)",
+      "title": "Lease terms that waive tenant rights",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.230",
+      "quote": "(1)(a) Except as provided in RCW 59.18.360 , any provision of a lease or other agreement, whether oral or written, whereby any section or subsection of this chapter is waived shall be deemed against public policy and shall be unenforceable. … (2) No rental agreement may provide that the tenant: (a) Agrees to waive or to forgo rights or remedies under this chapter; or (b) Agrees to waive or forgo any right to bring, join, or otherwise participate in or maintain any cause of action against the tenant's landlord or the landlord's representatives or agents including, but not limited to, class actions;"
+    },
+    {
+      "id": "repairs",
+      "section": "RCW 59.18.060(5)",
+      "title": "Landlord duty to keep the unit fit and repaired",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.060",
+      "quote": "The landlord will at all times during the tenancy keep the premises fit for human habitation, … (5) Except where the condition is attributable to wear resulting from ordinary use of the premises, make repairs and arrangements necessary to put and keep the premises in as good condition as it by law or rental agreement should have been, at the commencement of the tenancy;"
+    }
+  ]
+}

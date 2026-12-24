@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Reading · read your lease from both sides before you sign</title>
+<meta name="description" content="Paste a lease. Four agents read it in your browser: the clauses, cited Washington tenant law, plain English, and the landlord's side. Nothing is uploaded. Not legal advice.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="agent-manifest" href="agent-manifest.json">
+<link rel="preload" href="fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#desk">Skip to the lease desk</a>
+
+<header class="bar">
+  <a class="mark" href="#top" aria-label="Second Reading, home">Second <span class="carbon" data-text="Reading">Reading</span></a>
+  <nav aria-label="Main">
+    <a href="#readers">How it works</a>
+    <a href="#sources">Sources</a>
+    <a href="#privacy">Privacy</a>
+    <button type="button" class="linklike" data-open-settings>Model settings</button>
+  </nav>
+  <a class="cta" href="#desk">Check my lease</a>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <h1 id="h1">Every lease has <span class="carbon" data-text="two">two</span> readings.</h1>
+    <p class="lede">Tap a clause. See what it means for you, what the landlord means by it, and what Washington law says.</p>
+
+    <div class="table">
+      <aside class="margin you" id="read-you" aria-live="polite"></aside>
+      <figure class="sheet" aria-label="Sample lease, four clauses">
+        <figcaption>Sample lease · written for this page</figcaption>
+        <ol id="sheet-clauses" class="clauses"></ol>
+        <p class="law" id="read-law" aria-live="polite"></p>
+      </figure>
+      <aside class="margin them" id="read-them" aria-live="polite"></aside>
+    </div>
+
+    <div class="hero-foot">
+      <button type="button" class="primary" id="hero-run">Read the whole sample lease</button>
+      <p>Runs in this browser. Nothing is uploaded. Not legal advice.</p>
+    </div>
+  </section>
+
+  <section class="readers" id="readers" aria-labelledby="readers-h">
+    <h2 id="readers-h">Four readers. Each one signs what it says.</h2>
+    <ol class="crew">
+      <li><span class="role">Clause finder</span><p>Splits the lease into numbered clauses and tags the ones that set money, notice, access, repairs or rights.</p></li>
+      <li><span class="role">Rules checker</span><p>Looks up each tagged clause in a library of quoted Washington statute sections and says where they may conflict. Every verdict links to its source.</p></li>
+      <li><span class="role">Plain-English explainer</span><p>Says what you are agreeing to, with the lease's own amounts, in words a tired adult or a 12-year-old can follow.</p></li>
+      <li><span class="role">Landlord's reader</span><p>Argues the other side fairly: why a landlord writes the clause, and a version they could accept that still follows the law.</p></li>
+    </ol>
+    <div class="wire">
+      <p>The four readers are an open agent network. Its definition is public, so any agentic website can load it and run it in its own visitor's browser.</p>
+      <ul class="files">
+        <li><a href="agent-manifest.json">agent-manifest.json</a></li>
+        <li><a href="second_reading.network.json">second_reading.network.json</a></li>
+        <li><a href="links.json">links.json</a></li>
+        <li><a href="runtime.js">runtime.js</a></li>
+      </ul>
+      <p class="dim" id="net-status">Loading the network…</p>
+    </div>
+  </section>
+
+  <section class="desk" id="desk" aria-labelledby="desk-h">
+    <div class="desk-in">
+      <div class="paste">
+        <h2 id="desk-h">Your lease</h2>
+        <label for="lease" class="dim">Paste the text. It stays in this tab.</label>
+        <textarea id="lease" spellcheck="false" rows="18"></textarea>
+        <div class="tools">
+          <button type="button" class="ghost" id="use-sample">Use the sample</button>
+          <button type="button" class="ghost" id="clear-lease">Clear</button>
+          <span class="where">Law checked: Washington State, chapter 59.18 RCW</span>
+        </div>
+        <p class="mode" id="mode-line"></p>
+        <div class="go">
+          <button type="button" class="primary" id="run-demo">Run sample reading</button>
+          <button type="button" class="primary live" id="run-live" hidden>Read with my model</button>
+          <button type="button" class="ghost" data-open-settings>Model settings</button>
+        </div>
+        <p class="status" id="desk-status" role="status"></p>
+        <h3 class="trace-h">What the agents did</h3>
+        <ol class="trace" id="trace"><li class="dim">Nothing yet. Run a reading.</li></ol>
+      </div>
+      <div class="out">
+        <p class="summary" id="summary" aria-live="polite"></p>
+        <div id="results" class="results"><p class="empty">Findings appear here, one clause at a time, with each reader's signed line.</p></div>
+        <div class="after">
+          <button type="button" class="ghost" id="verify" disabled>Verify signatures</button>
+          <button type="button" class="ghost" id="print" disabled>Print</button>
+          <button type="button" class="ghost" id="download" disabled>Download findings</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sources" id="sources" aria-labelledby="sources-h">
+    <h2 id="sources-h">What the rules checker reads</h2>
+    <p class="dim" id="sources-meta"></p>
+    <ol id="sources-list" class="srcs"></ol>
+  </section>
+
+  <section class="privacy" id="privacy" aria-labelledby="privacy-h">
+    <h2 id="privacy-h">Not legal advice. Not uploaded.</h2>
+    <div class="cols">
+      <p>Second Reading helps you find the questions to ask before you sign. It does not tell you what a court would decide. For that, talk to a tenant-rights organisation or a lawyer in your area.</p>
+      <p>Your lease never leaves this tab. In a sample run nothing is sent anywhere. In a live run the lease goes only to the model provider you chose, with your own key, straight from your browser.</p>
+      <p>The rule library covers six topics in Washington State law, quoted word for word with links. Cities can add their own rules, and laws change. Where the library has no rule, the checker says so instead of guessing.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>Second Reading</span>
+  <span>Open source · agent network: <a href="agent-manifest.json">agent-manifest.json</a></span>
+</footer>
+
+<dialog id="settings" aria-labelledby="set-h">
+  <form method="dialog">
+    <h2 id="set-h">Model settings</h2>
+    <p class="dim">Use any OpenAI-compatible provider that allows browser calls. Your key is sent only to that address.</p>
+    <label>Provider URL<input id="set-url" type="url" autocomplete="off" placeholder="https://api.openai.com/v1"></label>
+    <label>Model<input id="set-model" autocomplete="off" placeholder="gpt-5.2"></label>
+    <label>API key<input id="set-key" type="password" autocomplete="off" placeholder="Paste your key"></label>
+    <label class="check"><input id="set-remember" type="checkbox"> Remember on this device (otherwise kept until the tab closes)</label>
+    <p class="err" id="set-msg" role="alert"></p>
+    <div class="go">
+      <button class="primary" id="set-save">Save</button>
+      <button class="ghost" id="set-cancel">Cancel</button>
+      <button class="ghost danger" id="set-delete">Delete key</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>
